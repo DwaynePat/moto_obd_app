@@ -1,0 +1,11 @@
+{
+    "name": "MotoScan AI",
+    "short_name": "MotoScan",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0A0E1A",
+    "theme_color": "#FF6B1A",
+    "description": "Intelligent Motorcycle OBD-II Diagnostic System",
+    "orientation": "portrait-primary",
+    "icons": []
+}

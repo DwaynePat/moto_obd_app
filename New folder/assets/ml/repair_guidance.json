@@ -1,0 +1,106 @@
+{
+  "Critical": [
+    {
+      "stepNumber": 1,
+      "instruction": "Stop riding immediately and turn off the engine. Do not restart until the fault is diagnosed.",
+      "toolRequired": null,
+      "requiresProfessional": false,
+      "estimatedTime": "2 min"
+    },
+    {
+      "stepNumber": 2,
+      "instruction": "Allow engine to cool completely for at least 30 minutes before inspecting.",
+      "toolRequired": null,
+      "requiresProfessional": false,
+      "estimatedTime": "30 min"
+    },
+    {
+      "stepNumber": 3,
+      "instruction": "Visually inspect engine bay for visible damage, leaks, loose wiring, or overheating signs.",
+      "toolRequired": "flashlight",
+      "requiresProfessional": false,
+      "estimatedTime": "10 min"
+    },
+    {
+      "stepNumber": 4,
+      "instruction": "Re-scan DTCs after cool-down. Record all active codes and freeze frame data before clearing.",
+      "toolRequired": "OBD-II scanner",
+      "requiresProfessional": false,
+      "estimatedTime": "5 min"
+    },
+    {
+      "stepNumber": 5,
+      "instruction": "Take the motorcycle to a certified mechanic for professional diagnosis. Critical faults can cause engine damage or safety hazards if ignored.",
+      "toolRequired": null,
+      "requiresProfessional": true,
+      "estimatedTime": "60 min"
+    }
+  ],
+  "Moderate": [
+    {
+      "stepNumber": 1,
+      "instruction": "Reduce riding intensity and avoid high-load conditions (highway speeds, steep inclines) until the fault is resolved.",
+      "toolRequired": null,
+      "requiresProfessional": false,
+      "estimatedTime": "2 min"
+    },
+    {
+      "stepNumber": 2,
+      "instruction": "Inspect the air filter. Remove and check for excessive dirt or blockage. Clean or replace if needed.",
+      "toolRequired": "screwdriver set",
+      "requiresProfessional": false,
+      "estimatedTime": "15 min"
+    },
+    {
+      "stepNumber": 3,
+      "instruction": "Check all vacuum hoses connected to the intake and throttle body for cracks, kinks, or loose connections.",
+      "toolRequired": "flashlight",
+      "requiresProfessional": false,
+      "estimatedTime": "10 min"
+    },
+    {
+      "stepNumber": 4,
+      "instruction": "Inspect spark plug condition. Remove and check electrode for fouling, excessive wear, or carbon buildup.",
+      "toolRequired": "spark plug socket",
+      "requiresProfessional": false,
+      "estimatedTime": "20 min"
+    },
+    {
+      "stepNumber": 5,
+      "instruction": "Clear the DTC and perform a test ride. If the fault code returns, schedule a service appointment.",
+      "toolRequired": "OBD-II scanner",
+      "requiresProfessional": true,
+      "estimatedTime": "10 min"
+    }
+  ],
+  "Minor": [
+    {
+      "stepNumber": 1,
+      "instruction": "Note the fault code and monitor motorcycle performance on your next few rides for any unusual behavior.",
+      "toolRequired": null,
+      "requiresProfessional": false,
+      "estimatedTime": "5 min"
+    },
+    {
+      "stepNumber": 2,
+      "instruction": "Check engine oil level and condition. Top up or change oil if below minimum level or appears dark and gritty.",
+      "toolRequired": "dipstick, funnel",
+      "requiresProfessional": false,
+      "estimatedTime": "10 min"
+    },
+    {
+      "stepNumber": 3,
+      "instruction": "Inspect battery terminals for corrosion. Clean with a wire brush and apply terminal protector if needed.",
+      "toolRequired": "wire brush",
+      "requiresProfessional": false,
+      "estimatedTime": "10 min"
+    },
+    {
+      "stepNumber": 4,
+      "instruction": "Clear the DTC and monitor on next ride. Schedule routine maintenance if the code reappears within 100 km.",
+      "toolRequired": "OBD-II scanner",
+      "requiresProfessional": false,
+      "estimatedTime": "5 min"
+    }
+  ]
+}
